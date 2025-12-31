@@ -1,0 +1,12 @@
+id: emily
+basic-info:
+  name: Emily
+  gender: female
+birthinfo:
+  date: 1989-03-22
+  time: 20:29:00
+  location: 
+    country: Taiwan
+    state: Taipei
+    city: Taipei
+  timezone: +08:00

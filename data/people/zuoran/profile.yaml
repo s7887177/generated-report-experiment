@@ -1,0 +1,12 @@
+id: zuoran
+basic-info:
+  name: 作然
+  gender: male
+birthinfo:
+  date: 2022-05-01
+  time: 23:38:00
+  location: 
+    country: Taiwan
+    state: Taipei
+    city: Taipei
+  timezone: +08:00

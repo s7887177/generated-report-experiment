@@ -1,0 +1,12 @@
+id: eason
+basic-info:
+  name: Eason
+  gender: male
+birthinfo:
+  date: 1992-07-01
+  time: 20:30:00
+  location: 
+    country: Taiwan
+    state: Taipei
+    city: Taipei
+  timezone: +08:00

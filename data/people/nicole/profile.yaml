@@ -1,0 +1,12 @@
+id: nicole
+basic-info:
+  name: Nicole
+  gender: female
+birthinfo:
+  date: 1989-11-11
+  time: 22:19:00
+  location: 
+    country: Taiwan
+    state: Taipei
+    city: Taipei
+  timezone: +08:00
